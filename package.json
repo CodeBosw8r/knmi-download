@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "jimp": "^1.6.0",
+    "jsfive": "^0.4.0"
+  }
+}
